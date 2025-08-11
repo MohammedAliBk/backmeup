@@ -1,0 +1,36 @@
+# ============================================================
+# 1. REMOTE SERVER CONFIG
+# ============================================================
+# Remote server username
+remote_user="username_here"
+
+# Remote server IP address or hostname
+remote_ip="192.168.1.??"
+
+# Path on the remote server where backups will be stored
+remote_target="/path/to/remote/backup"
+
+# ============================================================
+# 2. BACKUP DETAILS
+# ============================================================
+# Backup type: "full" or "incremental"
+backup_type="full"
+
+# Local path to the data you want to back up (example: /etc)
+local_target_name="/path/to/local/data"
+
+# Name for the directory inside the archive
+local_target_directory="data"
+
+# Local temporary storage path before transferring to remote server
+local_path="$HOME/.backups"
+
+# ============================================================
+# 3. COLORS FOR OUTPUT (Optional)
+# ============================================================
+RED="\033[0;31m"
+GREEN="\033[0;32m"
+YELLOW="\033[1;33m"
+BLUE="\033[0;34m"
+NC="\033[0m"
+

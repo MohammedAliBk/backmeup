@@ -1,0 +1,6 @@
+# Ignore all logs
+*.log
+
+# Ignore local backup config
+config/backup.conf
+
